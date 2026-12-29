@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T18:12:28+00:00",
+ "updated_at": "2026-12-29T03:17:39+00:00",
  "model": "gemini-3.5-flash-lite",
  "stocks": [
   {
@@ -7,52 +7,52 @@
    "symbol": "AAPL",
    "tv_symbol": "NASDAQ:AAPL",
    "name": "Apple Inc.",
-   "price": 344.19,
-   "change_percent": -0.43,
+   "price": 343.76,
+   "change_percent": -0.55,
    "price_date": "2026-12-28",
-   "rsi14": 51.4,
-   "sma50": 345.73,
+   "rsi14": 51.0,
+   "sma50": 345.72,
    "sma200": 312.75,
    "news": [
     {
-     "title": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One)",
-     "link": "https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/",
-     "source": "Motley Fool",
-     "published": "2026-12-28T17:20:02Z"
+     "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+     "link": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF",
+     "source": "Stocktwits",
+     "published": "2026-12-29T02:21:43Z"
     },
     {
-     "title": "Ranking the Best Magnificent Seven Stocks for 2027",
-     "link": "https://www.fool.com/investing/2026/12/28/ranking-the-best-magnificent-seven-stocks-for-2027/",
-     "source": "Motley Fool",
-     "published": "2026-12-28T16:35:01Z"
+     "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+     "link": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html",
+     "source": "Bloomberg",
+     "published": "2026-12-29T01:26:23Z"
     },
     {
-     "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-     "link": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
-     "source": "Yahoo Finance",
-     "published": "2026-12-28T16:05:09Z"
+     "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
+     "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS",
+     "source": "Stocktwits",
+     "published": "2026-12-29T00:19:50Z"
     },
     {
-     "title": "Broadcom Growth Potential 'Transformational' Amid Rising Custom AI Chip Demand, Tigress Financial Says",
-     "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-growth-potential-apos-transformational-155116129.html",
-     "source": "MT Newswires",
-     "published": "2026-12-28T15:51:16Z"
-    },
-    {
-     "title": "Stock Of The Year: Apple",
-     "link": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
+     "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+     "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/",
      "source": "24/7 Wall St.",
-     "published": "2026-12-28T15:13:28Z"
+     "published": "2026-12-29T00:07:17Z"
+    },
+    {
+     "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance",
+     "link": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-on-track-to-be-top-gainer-among-mag7-in-2026-this-analyst-thinks-siri-ai-could-decide-its-2027-performance/cNduRXaRaa0",
+     "source": "Stocktwits",
+     "published": "2026-12-28T23:16:06Z"
     }
    ],
    "stale": false,
    "ai": {
-    "status": "bullish",
-    "badge_text": "Позитивный фон",
-    "news_summary": "В новостях обсуждаются перспективы ведущих технологических компаний, а также Apple упоминается в качестве акции года.",
-    "tech_summary": "RSI14 находится на нейтральном уровне 51.4. Цена торгуется выше долгосрочной SMA200, но слегка ниже краткосрочной SMA50.",
-    "action_note": "Обратите внимание на реакцию цены около уровня SMA50 и общую динамику сектора.",
-    "analyzed_at": "2026-12-28T18:11:41+00:00"
+    "status": "neutral",
+    "badge_text": "Смешанные сигналы",
+    "news_summary": "Новости освещают геополитические риски для рынка, а также перспективы компании в сфере искусственного интеллекта и судебные ограничения приложений в Китае.",
+    "tech_summary": "Цена находится чуть ниже SMA50 (345.72), но выше SMA200 (312.75). RSI14 составляет 51.0, что указывает на нейтральное состояние индикатора.",
+    "action_note": "Стоит обратить внимание на взаимодействие цены с линией SMA50 и динамику удержания уровня выше SMA200 при ручном анализе графика.",
+    "analyzed_at": "2026-12-29T03:16:55+00:00"
    }
   },
   {
@@ -60,52 +60,52 @@
    "symbol": "MSFT",
    "tv_symbol": "NASDAQ:MSFT",
    "name": "Microsoft Corporation",
-   "price": 464.67,
-   "change_percent": -0.42,
+   "price": 463.73,
+   "change_percent": -0.62,
    "price_date": "2026-12-28",
-   "rsi14": 48.8,
-   "sma50": 494.16,
+   "rsi14": 48.4,
+   "sma50": 494.14,
    "sma200": 450.78,
    "news": [
     {
-     "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist in 2027",
-     "link": "https://www.fool.com/investing/2026/12/28/2-magnificent-seven-stocks-to-buy-hand-over-fist-in-2027/",
-     "source": "Motley Fool",
-     "published": "2026-12-28T17:35:01Z"
+     "title": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+     "link": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype",
+     "source": "TheStreet",
+     "published": "2026-12-29T01:03:00Z"
     },
     {
-     "title": "Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch.",
-     "link": "https://247wallst.com/investing/2026/12/28/alphabet-stock-has-plenty-of-wall-street-support-but-theres-a-catch/",
+     "title": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
+     "link": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr",
+     "source": "TIKR",
+     "published": "2026-12-29T00:50:17Z"
+    },
+    {
+     "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+     "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/",
      "source": "24/7 Wall St.",
-     "published": "2026-12-28T17:33:44Z"
+     "published": "2026-12-29T00:07:17Z"
     },
     {
-     "title": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One)",
-     "link": "https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/",
+     "title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
+     "link": "https://www.fool.com/investing/2026/12/28/amazon-web-services-is-losing-market-share-but-this-expected-problem-hasn-t-shown-up-yet-and-maybe-it-never-will/",
      "source": "Motley Fool",
-     "published": "2026-12-28T17:20:02Z"
+     "published": "2026-12-28T21:52:01Z"
     },
     {
-     "title": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-     "link": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html",
-     "source": "Yahoo Finance Video",
-     "published": "2026-12-28T17:18:22Z"
-    },
-    {
-     "title": "Microsoft Corporation (MSFT): Accelerating Backlog and Enterprise Demand Reaffirm AI Monetization Thesis",
-     "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-accelerating-backlog-171527360.html",
-     "source": "Insider Monkey",
-     "published": "2026-12-28T17:15:27Z"
+     "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html",
+     "source": "TipRanks",
+     "published": "2026-12-28T20:49:00Z"
     }
    ],
    "stale": false,
    "ai": {
     "status": "neutral",
-    "badge_text": "Смешанный сигнал",
-    "news_summary": "В новостях отмечаются растущий портфель заказов и высокий корпоративный спрос, подтверждающие тезис монетизации искусственного интеллекта, наряду с общими предупреждениями о рисках в сфере ИИ.",
-    "tech_summary": "Цена находится ниже SMA50 (494.16), но выше SMA200 (450.78), при этом RSI14 составляет 48.8, что отражает нейтральное состояние импульса.",
-    "action_note": "Стоит обратить внимание на взаимодействие цены с долгосрочной скользящей средней SMA200 и динамику преодоления уровня SMA50.",
-    "analyzed_at": "2026-12-28T18:11:50+00:00"
+    "badge_text": "Смешанные сигналы",
+    "news_summary": "В новостях обсуждаются риски и переоценка перспектив искусственного интеллекта на Уолл-стрит, а также конкурентная ситуация в облачном сегменте.",
+    "tech_summary": "Цена находится ниже SMA50 (494.14), но выше SMA200 (450.78). Индикатор RSI14 составляет 48.4, что соответствует нейтральной зоне.",
+    "action_note": "Стоит обратить внимание на удержание уровня долгосрочной скользящей средней SMA200 и динамику вблизи промежуточных сопротивлений.",
+    "analyzed_at": "2026-12-29T03:17:03+00:00"
    }
   },
   {
@@ -113,52 +113,52 @@
    "symbol": "NVDA",
    "tv_symbol": "NASDAQ:NVDA",
    "name": "NVIDIA Corporation",
-   "price": 140.17,
-   "change_percent": -1.17,
+   "price": 141.85,
+   "change_percent": 0.01,
    "price_date": "2026-12-28",
-   "rsi14": 46.3,
-   "sma50": 165.67,
-   "sma200": 197.85,
+   "rsi14": 47.4,
+   "sma50": 165.7,
+   "sma200": 197.86,
    "news": [
     {
-     "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
-     "link": "https://247wallst.com/investing/2026/12/28/amd-ceo-lisa-su-sold-16-million-of-stock-earlier-this-month-shares-are-still-up-120-this-year-despite-a-7-weekly-slide/",
-     "source": "24/7 Wall St.",
-     "published": "2026-12-28T17:53:37Z"
+     "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+     "link": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
+     "source": "Yahoo Finance Video",
+     "published": "2026-12-28T22:50:34Z"
+    },
+    {
+     "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
+     "link": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
+     "source": "Yahoo Finance Video",
+     "published": "2026-12-28T21:16:19Z"
+    },
+    {
+     "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
+     "link": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-28T20:45:55Z"
+    },
+    {
+     "title": "AI narratives for 2027, 10-year yields and gold ignoring Cuba strikes",
+     "link": "https://finance.yahoo.com/video/ai-narratives-for-2027-10-year-yields-and-gold-ignoring-cuba-strikes-183825210.html",
+     "source": "Yahoo Finance Video",
+     "published": "2026-12-28T18:38:25Z"
     },
     {
      "title": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
      "link": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html",
      "source": "Yahoo Finance Video",
      "published": "2026-12-28T17:18:22Z"
-    },
-    {
-     "title": "Chip stocks are booming, but are they predictable?",
-     "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
-     "source": "Yahoo Finance Video",
-     "published": "2026-12-28T17:08:20Z"
-    },
-    {
-     "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-     "link": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
-     "source": "Yahoo Finance Video",
-     "published": "2026-12-28T16:58:21Z"
-    },
-    {
-     "title": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
-     "link": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html",
-     "source": "Yahoo Finance Video",
-     "published": "2026-12-28T16:15:29Z"
     }
    ],
    "stale": false,
    "ai": {
     "status": "caution",
-    "badge_text": "Риск / Осторожно",
-    "news_summary": "В новостях обсуждаются риски для сектора чипов, политическое давление из-за продаж в Китай, а также падение котировок некоторых акций на фоне общего обсуждения нестабильности.",
-    "tech_summary": "Цена находится ниже ключевых скользящих средних SMA50 и SMA200, а индикатор RSI14 находится на отметке 46.3, отражая нейтрально-слабую динамику.",
-    "action_note": "Стоит обратить внимание на поведение цены около текущих уровней поддержки и реакцию рынка на регуляторные новости.",
-    "analyzed_at": "2026-12-28T18:12:12+00:00"
+    "badge_text": "Риск / Ниже SMA",
+    "news_summary": "Новости освещают риски регуляторных ограничений на чипы, геополитическую напряженность вокруг Тайваня и растущие предупреждения об угрозах в сфере искусственного интеллекта на фоне роста некоторых акций сектора.",
+    "tech_summary": "Цена находится ниже ключевых скользящих средних SMA50 (165.7) и SMA200 (197.86), а индикатор RSI14 составляет 47.4, отражая нейтрально-умеренную динамику.",
+    "action_note": "Инвестору следует обратить внимание на текущее положение цены ниже долгосрочных трендовых индикаторов и оценить влияние регуляторных и геополитических рисков.",
+    "analyzed_at": "2026-12-29T03:17:09+00:00"
    }
   },
   {
@@ -166,13 +166,31 @@
    "symbol": "KO",
    "tv_symbol": "NYSE:KO",
    "name": "The Coca-Cola Company",
-   "price": 95.11,
-   "change_percent": 1.11,
+   "price": 94.86,
+   "change_percent": 0.84,
    "price_date": "2026-12-28",
-   "rsi14": 53.4,
-   "sma50": 95.12,
+   "rsi14": 52.1,
+   "sma50": 95.11,
    "sma200": 85.8,
    "news": [
+    {
+     "title": "What Coca-Cola (KO) Holders Bought Into",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-holders-bought-231222714.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-28T23:12:22Z"
+    },
+    {
+     "title": "How A Strong US Dollar Could Shape Philip Morris Stock and Global Earnings",
+     "link": "https://finance.yahoo.com/markets/currencies/articles/strong-us-dollar-could-shape-220541367.html",
+     "source": "Simply Wall St.",
+     "published": "2026-12-28T22:05:41Z"
+    },
+    {
+     "title": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears",
+     "link": "https://stocktwits.com/news-articles/markets/equity/pepsi-co-downgraded-coca-cola-price-target-raised-as-freedom-broker-plays-down-weight-loss-drug-fears/cNdMubiRaaO",
+     "source": "Stocktwits",
+     "published": "2026-12-28T18:03:41Z"
+    },
     {
      "title": "Should You Buy PepsiCo Stock At A Discount?",
      "link": "https://www.trefis.com/stock/pep/articles/638929/should-you-buy-pepsico-stock-at-a-discount/2026-12-28",
@@ -184,34 +202,16 @@
      "link": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
      "source": "24/7 Wall St.",
      "published": "2026-12-28T15:13:28Z"
-    },
-    {
-     "title": "What Could Coca-Cola Stock Be Worth In Three Years?",
-     "link": "https://www.trefis.com/stock/ko/articles/639063/coca-cola-stock-could-reach-117-if-sales-keep-growing/2026-12-28",
-     "source": "Trefis",
-     "published": "2026-12-28T15:00:07Z"
-    },
-    {
-     "title": "Berkshire Hathaway Will Crush the S&P 500 This Year—Warren Buffett’s 4 Favorite Dividend Stocks Will Help",
-     "link": "https://247wallst.com/investing/2026/12/28/berkshire-hathaway-will-crush-the-sp-500-this-year-warren-buffetts-4-favorite-dividend-stocks-will-help/",
-     "source": "24/7 Wall St.",
-     "published": "2026-12-28T14:47:23Z"
-    },
-    {
-     "title": "What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?",
-     "link": "https://247wallst.com/investing/2026/12/28/what-would-10000-in-coca-cola-look-like-after-reinvesting-every-dividend-for-15-years/",
-     "source": "24/7 Wall St.",
-     "published": "2026-12-28T14:33:59Z"
     }
    ],
    "stale": false,
    "ai": {
     "status": "bullish",
     "badge_text": "Позитивный фон",
-    "news_summary": "Свежие новости обсуждают долгосрочный потенциал дивидендных акций и перспективы компании, явный негатив отсутствует.",
-    "tech_summary": "Цена находится около SMA50 (95.12) и значительно выше SMA200 (85.8), а RSI14 составляет 53.4, что указывает на умеренный нейтрально-бычий настрой.",
-    "action_note": "Стоит обратить внимание на поведение цены около уровня скользящей средней SMA50 и общую динамику в секторе.",
-    "analyzed_at": "2026-12-28T18:12:18+00:00"
+    "news_summary": "Аналитики отмечают повышение целевых цен по компании на фоне ослабления опасений по поводу препаратов для похудения, при этом общая новостная лента носит спокойный характер.",
+    "tech_summary": "Индикатор RSI14 находится на нейтральном уровне 52.1. Цена располагается выше долгосрочной SMA200, но находится чуть ниже краткосрочной SMA50.",
+    "action_note": "Инвестору стоит обратить внимание на взаимодействие цены с уровнем SMA50 при дальнейшем анализе графика.",
+    "analyzed_at": "2026-12-29T03:17:17+00:00"
    }
   },
   {
@@ -219,52 +219,52 @@
    "symbol": "TSLA",
    "tv_symbol": "NASDAQ:TSLA",
    "name": "Tesla, Inc.",
-   "price": 383.8,
-   "change_percent": -2.47,
+   "price": 385.83,
+   "change_percent": -1.95,
    "price_date": "2026-12-28",
-   "rsi14": 50.6,
-   "sma50": 383.4,
-   "sma200": 378.86,
+   "rsi14": 51.5,
+   "sma50": 383.44,
+   "sma200": 378.87,
    "news": [
     {
-     "title": "The US Struck Cuba. Stocks Rose In The Week After 11 Of 16 Past Strikes",
-     "link": "https://www.trefis.com/stock/spy/articles/639210/the-us-struck-cuba-stocks-rose-in-the-week-after-11-of-16-past-strikes/2026-12-28",
-     "source": "Trefis",
-     "published": "2026-12-28T17:50:05Z"
-    },
-    {
-     "title": "Longtime Tesla Bear Whitney Tilson Recommends the Stock After a Cybercab Ride",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/longtime-tesla-bear-whitney-tilson-173942361.html",
-     "source": "GuruFocus.com",
-     "published": "2026-12-28T17:39:42Z"
-    },
-    {
-     "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist in 2027",
-     "link": "https://www.fool.com/investing/2026/12/28/2-magnificent-seven-stocks-to-buy-hand-over-fist-in-2027/",
+     "title": "Should You Buy Tesla Stock Before Earnings?",
+     "link": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/",
      "source": "Motley Fool",
-     "published": "2026-12-28T17:35:01Z"
+     "published": "2026-12-29T01:50:01Z"
     },
     {
-     "title": "Musk: As FSD Went, “So It Will Go With” Humanoid Robots. Is Tesla’s Optimus Next?",
-     "link": "https://www.tikr.com/blog/musk-as-fsd-went-so-it-will-go-with-humanoid-robots-is-teslas-optimus-next?ref=yahoofinance&tlnk=yf-261228-jq6j34fp",
+     "title": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
+     "link": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj",
+     "source": "Stocktwits",
+     "published": "2026-12-29T00:23:21Z"
+    },
+    {
+     "title": "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
+     "link": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk?ref=yahoofinance&tlnk=yf-261228-23q9ccf8",
      "source": "TIKR",
-     "published": "2026-12-28T17:30:39Z"
+     "published": "2026-12-28T23:10:51Z"
     },
     {
-     "title": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One)",
-     "link": "https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/",
+     "title": "Shopify jumps 22 places higher on the Roundtable 100",
+     "link": "https://www.thestreet.com/crypto/markets/shopify-jumps-22-places-higher-on-the-roundtable-100",
+     "source": "TheStreet",
+     "published": "2026-12-28T23:00:00Z"
+    },
+    {
+     "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
      "source": "Motley Fool",
-     "published": "2026-12-28T17:20:02Z"
+     "published": "2026-12-28T22:16:55Z"
     }
    ],
    "stale": false,
    "ai": {
-    "status": "strong_bullish",
-    "badge_text": "Сильный сигнал",
-    "news_summary": "В новостях обсуждаются перспективы роста технологического сектора в 2027 году, развитие беспилотных технологий и робототехники Tesla, а также смена позиции одного из известных медведей в отношении акций компании.",
-    "tech_summary": "Цена находится чуть выше скользящих средних SMA50 (383.4) и SMA200 (378.86), при этом SMA50 располагается выше SMA200. Индикатор RSI14 находится на нейтральной отметке 50.6.",
-    "action_note": "Инвестору стоит обратить внимание на реакцию цены вблизи текущих уровней скользящих средних SMA50 и SMA200 для оценки устойчивости текущего положения.",
-    "analyzed_at": "2026-12-28T18:12:26+00:00"
+    "status": "neutral",
+    "badge_text": "Смешанный фон",
+    "news_summary": "В новостях обсуждаются предстоящие отчеты компании, конкуренция со стороны беспилотников Waymo и сотрудничество при создании элементов управления для Cybercab на фоне общего давления на технологический сектор.",
+    "tech_summary": "RSI14 находится на отметке 51.5, что соответствует нейтральной зоне. Цена акции держится выше как SMA50 (383.44), так и SMA200 (378.87), при этом SMA50 располагается выше SMA200.",
+    "action_note": "Инвестору стоит обратить внимание на реакцию цены вблизи скользящих средних SMA50 и SMA200, а также следить за новостями перед публикацией отчетности.",
+    "analyzed_at": "2026-12-29T03:17:37+00:00"
    }
   }
  ]
